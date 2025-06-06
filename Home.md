@@ -1,5 +1,5 @@
 # **CheekiRebreeki V1 - Overiew**
-Tested on 3.11 FIKA
+Tested on 3.11 FIKA - AI Assistance Was Used
 
 The CheekiRebreei mod changes how death is handled in the game. Instead of dying instantly, players who take fatal damage enter a "downed" state. This gives their teammates a chance to bring them back into the fight.
 
