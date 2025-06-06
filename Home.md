@@ -8,7 +8,7 @@ It is made with simplicity in mind. With the goal of keeping players together in
 **Core Features**
 
 **Downed State (Instead of Death) (DONE):**
-When you take what would normally be fatal damage to your head or chest, you are "downed" instead of killed. You are forced into a prone position, cannot move, and a "YOU ARE DOWNED!" message appears on your screen.
+When you take what would normally be fatal damage to your head or chest, you are "downed" instead of killed. You are forced into a prone position, controls are disabled, and a "YOU ARE DOWNED!" message appears on your screen.
 
 **Reviving Teammates (DONE):**
 To revive a downed teammate, you must get close to them (within a set radius) and press the revive key (new). Players will come back with the configured percentage of health.
