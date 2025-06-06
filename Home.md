@@ -25,4 +25,7 @@ Revive Keybind: Change the key used to perform the revive action.
 Revive Health: Set the percentage of health a player gets back after being revived.
 Revive Radius: Adjust how close you need to be to a downed teammate to revive them. 
 
+Known "Issues":
+Would be nice if AI ignored down players.
+
 FREE USE, feel free to contribute to this script or use it in your personal project!
