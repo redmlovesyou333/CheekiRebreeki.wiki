@@ -1,6 +1,8 @@
 # **CheekiRebreeki V1 - Overiew**
 The CheekiRebreei mod changes how death is handled in the game. Instead of dying instantly, players who take fatal damage enter a "downed" state. This gives their teammates a chance to bring them back into the fight.
 
+It is made with simplicity in mind.
+
 **Core Features**
 
 **Downed State (Instead of Death) (DONE):**
